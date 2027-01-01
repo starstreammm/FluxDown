@@ -1,7 +1,8 @@
 name: Publish Server Docker Image (amd64)
 
 on:
-    workflow_dispatch:
+    push:
+        branches: [server-docker-amd64]
 
 permissions:
     contents: read
